@@ -6458,6 +6458,9 @@ bool ZedCamera::publishSensorsData(rclcpp::Time force_ts)
   rclcpp::Time now = get_clock()->now();
 
   sl::SensorsData sens_data;
+  if (1){
+    return false;
+  }
 
   if (mSvoMode || mSensCameraSync || mSimMode) {
     sl::ERROR_CODE err =

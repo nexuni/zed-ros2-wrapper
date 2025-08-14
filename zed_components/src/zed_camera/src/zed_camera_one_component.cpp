@@ -1963,7 +1963,8 @@ void ZedCameraOne::threadFunc_pubSensorsData()
 
       _imuPublishing = areSensorsTopicsSubscribed();
 
-      if (!_imuPublishing && !_publishImuTF) {
+      // if (!_imuPublishing && !_publishImuTF) {
+      if (1){
         rclcpp::sleep_for(
           std::chrono::milliseconds(200));    // Avoid busy-waiting
         continue;
